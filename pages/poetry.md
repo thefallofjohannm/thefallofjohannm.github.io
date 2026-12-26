@@ -1,5 +1,5 @@
 ---
-title: "Poetrygit "
+title: "Poetry"
 layout: default
 permalink: "/poetry/"
 ---
