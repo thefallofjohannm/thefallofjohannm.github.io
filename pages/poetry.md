@@ -4,6 +4,6 @@ layout: default
 permalink: "/poetry/"
 ---
 
-# Básně
+# Poetry
 
 {% include category-list.html category="poetry" %}

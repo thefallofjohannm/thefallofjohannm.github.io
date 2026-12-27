@@ -1,5 +1,5 @@
 ---
-title: "Hudba"
+title: "Music"
 layout: default
 permalink: "/music/"
 ---
