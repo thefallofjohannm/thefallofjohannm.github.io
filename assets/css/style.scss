@@ -3,3 +3,8 @@
 
 @use "jekyll-theme-minimalist";
 @use "blog-roll";
+
+.category-list {
+    list-style-type: square;
+    padding-left: 1.2em;
+}
