@@ -1,7 +1,8 @@
 ---
 layout: post
 title: El peor dolor
-category: lyrics
+category: poetry
+subcategory: lyrics
 ---
 
 El peor dolor  
