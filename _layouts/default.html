@@ -28,5 +28,8 @@
         {%- include footer.html -%}
       </footer>
     </div>
+    {%- if jekyll.environment == "production" %}
+    <img src="https://tma.gcwa.ggu.cz/count?p={{ page.url | url_encode }}" alt="" width="1" height="1" style="position:absolute">
+    {%- endif %}
   </body>
 </html>
